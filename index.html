@@ -6,82 +6,124 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Git Commands Notes</title>
 	<style>
-		body { font-family: Arial, sans-serif; margin: 40px; background: #f9f9f9; }
-		h1 { color: #333; }
-		.git-command-block {
+		body {
+			font-family: 'Segoe UI', Arial, sans-serif;
+			margin: 0;
+			background: linear-gradient(120deg, #e0e7ff 0%, #f0fdfa 100%);
+			min-height: 100vh;
+		}
+		.container {
+			max-width: 1100px;
+			margin: 40px auto;
 			background: #fff;
-			border: 1px solid #ccc;
-			border-radius: 8px;
-			margin-bottom: 20px;
-			padding: 20px;
-			box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+			border-radius: 18px;
+			box-shadow: 0 8px 32px rgba(60, 60, 120, 0.12);
+			padding: 40px 32px 32px 32px;
+		}
+		h1 {
+			color: #1e293b;
+			text-align: center;
+			margin-bottom: 36px;
+			letter-spacing: 1px;
+		}
+		.notes-grid {
+			display: grid;
+			grid-template-columns: repeat(2, 1fr);
+			gap: 28px 32px;
+		}
+		@media (max-width: 900px) {
+			.notes-grid {
+				grid-template-columns: 1fr;
+			}
+		}
+		.git-command-block {
+			background: linear-gradient(120deg, #f0fdfa 0%, #e0e7ff 100%);
+			border: 1.5px solid #a5b4fc;
+			border-radius: 14px;
+			box-shadow: 0 2px 12px rgba(60, 60, 120, 0.07);
+			padding: 24px 20px 18px 20px;
+			margin-bottom: 0;
+			transition: transform 0.12s, box-shadow 0.12s;
+		}
+		.git-command-block:hover {
+			transform: translateY(-4px) scale(1.02);
+			box-shadow: 0 8px 32px rgba(60, 60, 120, 0.16);
+			border-color: #6366f1;
 		}
 		.git-command-block h2 {
 			margin-top: 0;
-			color: #2d5a8c;
+			color: #3730a3;
+			font-size: 1.25rem;
+			margin-bottom: 8px;
 		}
 		.git-command-block p {
-			margin: 8px 0 0 0;
+			margin: 0;
+			color: #334155;
+			font-size: 1.05rem;
 		}
 	</style>
 </head>
 <body>
-	<h1>Notes on Common Git Commands</h1>
-	<div class="git-command-block">
-		<h2>git init</h2>
-		<p><strong>Description:</strong> Initialize a new Git repository.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git clone &lt;url&gt;</h2>
-		<p><strong>Description:</strong> Clone a repository from a remote URL.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git status</h2>
-		<p><strong>Description:</strong> Show the working directory status.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git add &lt;file&gt;</h2>
-		<p><strong>Description:</strong> Add file(s) to the staging area.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git commit -m "message"</h2>
-		<p><strong>Description:</strong> Commit staged changes with a message.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git log</h2>
-		<p><strong>Description:</strong> Show commit history.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git branch</h2>
-		<p><strong>Description:</strong> List, create, or delete branches.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git checkout &lt;branch&gt;</h2>
-		<p><strong>Description:</strong> Switch to another branch.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git merge &lt;branch&gt;</h2>
-		<p><strong>Description:</strong> Merge a branch into the current branch.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git pull</h2>
-		<p><strong>Description:</strong> Fetch and merge changes from remote.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git push</h2>
-		<p><strong>Description:</strong> Push local commits to remote repository.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git remote -v</h2>
-		<p><strong>Description:</strong> Show remote repository URLs.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git diff</h2>
-		<p><strong>Description:</strong> Show changes between commits, branches, etc.</p>
-	</div>
-	<div class="git-command-block">
-		<h2>git rm &lt;file&gt;</h2>
-		<p><strong>Description:</strong> Remove file(s) from the working directory and staging area.</p>
+	<div class="container">
+		<h1>Notes on Common Git Commands</h1>
+		<div class="notes-grid">
+			<div class="git-command-block">
+				<h2>git init</h2>
+				<p><strong>Description:</strong> Initialize a new Git repository.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git clone &lt;url&gt;</h2>
+				<p><strong>Description:</strong> Clone a repository from a remote URL.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git status</h2>
+				<p><strong>Description:</strong> Show the working directory status.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git add &lt;file&gt;</h2>
+				<p><strong>Description:</strong> Add file(s) to the staging area.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git commit -m "message"</h2>
+				<p><strong>Description:</strong> Commit staged changes with a message.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git log</h2>
+				<p><strong>Description:</strong> Show commit history.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git branch</h2>
+				<p><strong>Description:</strong> List, create, or delete branches.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git checkout &lt;branch&gt;</h2>
+				<p><strong>Description:</strong> Switch to another branch.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git merge &lt;branch&gt;</h2>
+				<p><strong>Description:</strong> Merge a branch into the current branch.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git pull</h2>
+				<p><strong>Description:</strong> Fetch and merge changes from remote.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git push</h2>
+				<p><strong>Description:</strong> Push local commits to remote repository.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git remote -v</h2>
+				<p><strong>Description:</strong> Show remote repository URLs.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git diff</h2>
+				<p><strong>Description:</strong> Show changes between commits, branches, etc.</p>
+			</div>
+			<div class="git-command-block">
+				<h2>git rm &lt;file&gt;</h2>
+				<p><strong>Description:</strong> Remove file(s) from the working directory and staging area.</p>
+			</div>
+		</div>
 	</div>
 </body>
 </html>
